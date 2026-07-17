@@ -7,13 +7,14 @@
     text-wrap: balance;
   }
 
-  /* Themed scrollbar for dark panels */
+  /* Themed scrollbar for dark panels (vertical + horizontal) */
   .scrollbar-dark {
     scrollbar-width: thin;
     scrollbar-color: #404040 transparent;
   }
   .scrollbar-dark::-webkit-scrollbar {
     width: 4px;
+    height: 4px;
   }
   .scrollbar-dark::-webkit-scrollbar-track {
     background: transparent;
@@ -24,6 +25,9 @@
   }
   .scrollbar-dark::-webkit-scrollbar-thumb:hover {
     background-color: #525252;
+  }
+  .scrollbar-dark::-webkit-scrollbar-corner {
+    background: transparent;
   }
 
   /* One-shot critical alert flash — inset red border + soft glow, never loops */

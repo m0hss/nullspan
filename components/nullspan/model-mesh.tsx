@@ -86,7 +86,7 @@ export function ModelMesh({ models, modelHistory, selectedId, onSelect, onMute, 
         <CardTitle className="text-sm font-medium text-neutral-300 tracking-wider">MODEL MESH</CardTitle>
       </CardHeader>
       <CardContent className="p-0">
-        <div className="overflow-x-auto">
+        <div className="overflow-auto max-h-[min(28rem,50vh)] lg:max-h-[min(32rem,55vh)] scrollbar-dark">
           <table className="w-full text-xs">
             <thead>
               <tr className="border-y border-neutral-800 text-neutral-500 tracking-wider">

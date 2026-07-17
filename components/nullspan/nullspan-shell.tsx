@@ -89,7 +89,7 @@ export function NullspanShell({
               variant="ghost"
               size="icon"
               onClick={onToggleSidebar}
-              className="text-neutral-400 hover:text-cyan-400 shrink-0"
+              className="text-neutral-400 hover:text-cyan-400 hover:bg-neutral-800 shrink-0"
               aria-label="Toggle sidebar"
             >
               <ChevronRight
@@ -155,7 +155,7 @@ export function NullspanShell({
               variant="ghost"
               size="icon"
               onClick={onToggleSidebar}
-              className="md:hidden text-neutral-400 hover:text-cyan-400 shrink-0"
+              className="md:hidden text-neutral-400 hover:text-cyan-400 hover:bg-neutral-800 shrink-0"
               aria-label="Open menu"
             >
               <Menu className="w-4 h-4" />

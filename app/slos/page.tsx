@@ -31,26 +31,30 @@ export default function SlosPage() {
 
       <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-4">
         {ranked.map(({ model }) => (
-          <Card key={model.id} className="bg-neutral-900 border-neutral-700">
-            <CardHeader className="pb-3">
-              <div className="flex items-center justify-between">
-                <div className="flex items-center gap-2">
-                  <div
-                    className={`w-2 h-2 rounded-full ${statusDot(model.status)} ${
-                      model.status !== "down" ? "animate-pulse" : ""
-                    }`}
-                  />
-                  <Link href={`/models/${model.id}`} className="text-cyan-400 font-mono hover:underline">
-                    {model.name}
-                  </Link>
+          <Link
+            key={model.id}
+            href={`/models/${model.id}`}
+            className="block rounded-lg focus:outline-none focus-visible:ring-1 focus-visible:ring-cyan-400"
+          >
+            <Card className="bg-neutral-900 border-neutral-700 h-full transition-colors hover:border-cyan-500/40 hover:bg-neutral-900/80">
+              <CardHeader className="pb-3">
+                <div className="flex items-center justify-between">
+                  <div className="flex items-center gap-2">
+                    <div
+                      className={`w-2 h-2 rounded-full ${statusDot(model.status)} ${
+                        model.status !== "down" ? "animate-pulse" : ""
+                      }`}
+                    />
+                    <span className="text-cyan-400 font-mono">{model.name}</span>
+                  </div>
+                  <span className="text-[10px] text-neutral-500 uppercase tracking-wider">{model.provider}</span>
                 </div>
-                <span className="text-[10px] text-neutral-500 uppercase tracking-wider">{model.provider}</span>
-              </div>
-            </CardHeader>
-            <CardContent>
-              <SloBudgets model={model} history={modelHistory[model.id] ?? []} />
-            </CardContent>
-          </Card>
+              </CardHeader>
+              <CardContent>
+                <SloBudgets model={model} history={modelHistory[model.id] ?? []} />
+              </CardContent>
+            </Card>
+          </Link>
         ))}
       </div>
     </div>
