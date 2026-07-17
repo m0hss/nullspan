@@ -4,6 +4,7 @@
 [![Next.js](https://img.shields.io/badge/Next.js-15-blue?style=flat&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
 [![React](https://img.shields.io/badge/React-19-blue?style=flat&logo=react&logoColor=white)](https://react.dev/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+
 **AI Ops Command Center** — a frontend MVP for monitoring LLM/API production stacks: latency, token cost, error spikes, model health, and incident feed.
 
 All telemetry is **mock + client-side live simulation** — no provider keys or backend.
