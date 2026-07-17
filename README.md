@@ -1,17 +1,12 @@
 # Nullspan
 
-[![Next.js](https://img.shields.io/badge/Next.js-15-black?style=flat-square&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
-[![React](https://img.shields.io/badge/React-19-61DAFB?style=flat-square&logo=react&logoColor=black)](https://react.dev/)
-[![TypeScript](https://img.shields.io/badge/TypeScript-5-3178C6?style=flat-square&logo=typescript&logoColor=white)](https://www.typescriptlang.org/)
-[![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-3.4-38B2AC?style=flat-square&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
-[![pnpm](https://img.shields.io/badge/pnpm-required-F69220?style=flat-square&logo=pnpm&logoColor=white)](https://pnpm.io/)
-[![License](https://img.shields.io/badge/license-private-lightgrey?style=flat-square)](#license)
-
-Cyberpunk-styled **AI Ops Command Center** — a frontend MVP for monitoring LLM/API production stacks: latency, token cost, error spikes, model health, and incident feed.
+[![Node.js](https://img.shields.io/badge/Node.js-20+-blue?style=flat&logo=nodedotjs&logoColor=white)](https://nodejs.org/)
+[![Next.js](https://img.shields.io/badge/Next.js-15-blue?style=flat&logo=nextdotjs&logoColor=white)](https://nextjs.org/)
+[![React](https://img.shields.io/badge/React-19-blue?style=flat&logo=react&logoColor=white)](https://react.dev/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+**AI Ops Command Center** — a frontend MVP for monitoring LLM/API production stacks: latency, token cost, error spikes, model health, and incident feed.
 
 All telemetry is **mock + client-side live simulation** — no provider keys or backend.
-
-> **Brand accent:** Neon Blade — electric cyan `#00f0ff` + hot pink `#ff2a6d` on near-black.
 
 ## Table of contents
 
@@ -103,5 +98,4 @@ pnpm start
 
 ## License
 
-Private / proprietary — not currently published under an open-source license.
-Add a root `LICENSE` file if you want to open the repo (e.g. MIT) and swap the license badge accordingly.
+Released under the [MIT License](LICENSE).
